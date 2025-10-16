@@ -28,7 +28,7 @@
 <p dir="ltr"><span>Known for its AI platform, </span><span>Infosys Nia</span><span>, Infosys offers scalable AI and automation solutions designed for large global corporations.</span></p>
 <p dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex, long-term projects that require extensive resources and enterprise-grade infrastructure.👉 Visit </span><span>https://www.infosys.com/</span></p>
 <p><strong>&nbsp;</strong></p>
-<p dir="ltr"><span>4. Wipro</span></p>
+<h3 dir="ltr"><span>4. Wipro</span></h3>
 <p dir="ltr"><span>With deep expertise in AI consulting, implementation, and operations, Wipro delivers large-scale AI systems to industries such as healthcare, retail, and finance.</span></p>
 <p dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex, long-term projects that require extensive resources and enterprise-grade infrastructure.👉 Visit</span><span> https://www.wipro.com/</span></p>
 <p><strong>&nbsp;</strong></p>
