@@ -47,7 +47,7 @@
 <p style="text-align: justify;" dir="ltr"><span>Wipro leverages AI for digital transformation, focusing on enterprise automation, generative AI, and cognitive computing solutions. They serve global corporations with large IT ecosystems.</span></p>
 <p style="text-align: justify;" dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex, long-term projects that require extensive resources and enterprise-grade infrastructure.👉 Visit </span><a href="https://www.wipro.com/"><span>https://www.wipro.com/</span></a></p>
 <p style="text-align: justify;"><strong>&nbsp;</strong></p>
-<p style="text-align: justify;" dir="ltr"><span>5. HCLTech</span></p>
+<h3 dir="ltr" style="text-align: justify;"><span>5. HCLTech</span></h3>
 <p style="text-align: justify;" dir="ltr"><span>HCLTech offers advanced AI services to enterprises, encompassing machine learning, computer vision, and AI-driven automation. They are known for their expertise in enterprise integration and global delivery capacity.</span></p>
 <p style="text-align: justify;" dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex, long-term projects that require extensive resources and enterprise-grade infrastructure.👉 Visit </span><a href="https://www.hcltech.com/"><span>https://www.hcltech.com/</span></a></p>
 <p style="text-align: justify;"><strong>&nbsp;</strong></p>
@@ -63,7 +63,7 @@
 <p style="text-align: justify;" dir="ltr"><span>Tech Mahindra specializes in AI-powered automation, generative AI, and digital transformation for global clients across telecom, automotive, and manufacturing sectors.</span></p>
 <p style="text-align: justify;" dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex, long-term projects that require extensive resources and enterprise-grade infrastructure.👉 Visit </span><a href="https://www.techmahindra.com/"><span>https://www.techmahindra.com/</span></a></p>
 <p style="text-align: justify;"><strong>&nbsp;</strong></p>
-<p style="text-align: justify;" dir="ltr"><span>9. Persistent Systems</span></p>
+<h3 dir="ltr" style="text-align: justify;"><span>9. Persistent Systems</span></h3>
 <p style="text-align: justify;" dir="ltr"><span>Persistent delivers AI-powered enterprise solutions with a strong focus on data-driven platforms, generative AI, and integration across enterprise ecosystems.</span></p>
 <p style="text-align: justify;" dir="ltr"><span>Best suited for:</span><span> Large enterprises, Fortune 500 companies, and complex long-term projects requiring extensive resources and enterprise-grade infrastructure.</span></p>
 <p style="text-align: justify;" dir="ltr"><span>👉 Visit </span><a href="https://www.persistent.com/"><span>https://www.persistent.com/</span></a></p>
