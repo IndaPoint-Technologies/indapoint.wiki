@@ -1,4 +1,4 @@
-<h1 style="text-align: justify;"><strong id="docs-internal-guid-e4e61945-7fff-d2b5-8de0-caa57926d56d"><span>What Is the Typical Cost of Hiring Generative AI Developers in India? A Comprehensive Guide for Businesses</span></strong></h1>
+
 <p style="text-align: justify;"><span></span></p>
 <p style="text-align: justify;"><span></span></p>
 <p style="text-align: justify;"><span></span></p>
